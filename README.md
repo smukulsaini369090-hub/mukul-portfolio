@@ -1,59 +1,34 @@
-Mukul Saini — AI Prompt Engineer & Autonomous Systems Architect
+# Mukul Saini — Spatial 3D Engineering Portfolio
 
-Production portfolio showcasing deterministic prompt pipelines, LLM guardrail architectures, and 100% hands-free voice automation systems running in production.
+Interactive Spatial 3D engineering portfolio showcasing real-time Voice OS systems, privacy-first Android RPA, local-first GPU media pipelines, and offline-resilient civic PWAs.
 
-🌐 Live Deployments
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-mukul--portfolio--ruddy.vercel.app-0A84FF?style=for-the-badge&logo=vercel&logoColor=white)](https://mukul-portfolio-ruddy.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-buildwithmukul-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/buildwithmukul)
+[![GitHub](https://img.shields.io/badge/GitHub-smukulsaini369090--hub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/smukulsaini369090-hub)
 
-Portfolio Website: mukul-portfolio-ruddy.vercel.app
+---
 
-MAX AI Live Hub: max-ai-web.web.app
+## Featured Flagship Systems
 
-⚡ Core Highlights & Shipped Systems
+| System | Summary | Live Portal & Source |
+| :--- | :--- | :--- |
+| **OMNI-VOICE (`v2.7.1`)** | Sub-800ms cross-platform Voice OS controller with Gemini Live Speech-to-Speech, `<100ms` local ONNX barge-in, 21 universal MCP (`2025-03-26`) tools, and a deterministic 3-tier security sandbox | [Portal](https://omni-voice-seven.vercel.app/) · [GitHub](https://github.com/smukulsaini369090-hub/OMNI-VOICE) |
+| **JARVIS / MAX AI (`v1.0.6`)** | Privacy-first Android 10+ autonomous Accessibility RPA engine in 100% Kotlin with compiled-regex PII masking, Financial No-Go Zones, SQLCipher Room DB, and HITL safety overlays | [Portal](https://jarvis-maxai.vercel.app) · [GitHub](https://github.com/smukulsaini369090-hub/JARVIS) |
+| **ViceClip Studio (`v1.2.0`)** | Local-first AI Shorts & TikTok clipping studio hitting 60fps 1080×1920 NVIDIA NVENC export within a strict 6 GB VRAM ceiling at `$0` cloud render cost | [Portal](https://viceclip-studio.vercel.app) · [GitHub](https://github.com/smukulsaini369090-hub/viceclip-studio) |
+| **LokSaathi (लोकसाथी)** | Bilingual (Hindi/English), offline-first civic welfare PWA indexing 519 verified government schemes with deterministic rules, 32 fake-scheme redirects, and client-side Canvas PII blur | [Live App](https://lok-saathi.vercel.app) · [GitHub](https://github.com/smukulsaini369090-hub/LokSaathi) |
 
-1. MAX AI — Hands-Free Android OS Voice Assistant
+---
 
-Architected a 100% voice-activated Android automation assistant powered by native Accessibility Services.
+## Architecture & Tech Stack
 
-Implemented deterministic bilingual (Hindi/English) speech-to-intent LLM parsing pipelines outputting strict JSON action payloads.
+- **Spatial Stage:** Real-time **Three.js (`r128`)** 3D canvas paired with GPU-composited glassmorphic surfaces and specular accents.
+- **Design Token Engine:** Dynamic CSS custom-property switching across Dark/Light themes and Sapphire, Cyan, and Violet accent palettes.
+- **Stack:** HTML5, Tailwind CSS (`3.4.17`), JavaScript (ES6+), Three.js `r128`, deployed as a zero-build static edge bundle on Vercel.
 
-Deployed the public distribution web platform on Firebase Cloud Hosting.
+---
 
-2. Claude Behavioral Structuring & LLM Guardrails
+## Contact
 
-Engineered Few-Shot and Chain-of-Thought (CoT) system prompt frameworks to eliminate model drift and ungrounded hallucinations.
-
-Enforced context-window bounds and schema validators across downstream application endpoints.
-
-3. Quantitative Order Flow Analytics
-
-Built automated Python and Jupyter modeling pipelines evaluating institutional order flow and volume/price structures on the National Stock Exchange (NSE).
-
-🛠️ Production Stack & Tools
-
-AI & LLM Architecture: Claude API, Deterministic System Prompts, Few-Shot / Chain-of-Thought, JSON Schema Validation, Hallucination Mitigation.
-
-Languages & Scripting: Python 3.12, HTML5 / Modern CSS, JavaScript (ES6+), Bash.
-
-Frameworks & Platforms: Android Studio (Accessibility APIs), Tailwind CSS, Firebase CDN, Vercel CI/CD, Jupyter Notebooks.
-
-🎓 Education & Certifications
-
-Diploma in Data Science & Neural Networks — DUCAT School of AI, Pitampura (Aug 2026)
-
-Bachelor of Computer Applications (BCA) — IGNOU, New Delhi (Enrolled Aug 2026)
-
-Generative AI Mastermind Certification — Certified
-
-Senior Secondary (CBSE Class XII) — Kendriya Vidyalaya (87% Aggregate)
-
-📬 Contact & Availability
-
-Current Status: Available for Immediate Joining (Full-Time, Contract, Remote & Delhi NCR)
-
-Email: smukulsaini369090@gmail.com
-
-Phone: +91 9318314440
-
-LinkedIn: linkedin.com/in/mukul-saini-aa922336b
-
-GitHub: github.com/smukulsaini369090-hub
+- **LinkedIn:** [linkedin.com/in/buildwithmukul](https://www.linkedin.com/in/buildwithmukul)
+- **GitHub:** [github.com/smukulsaini369090-hub](https://github.com/smukulsaini369090-hub)
+- **Email:** [smukulsaini369090@gmail.com](mailto:smukulsaini369090@gmail.com)
