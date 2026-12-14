@@ -1,0 +1,31 @@
+# mukul-portfolio
+
+> Single-file Spatial 3D engineering portfolio built with Three.js r128, Tailwind CSS 3.4.17, and Web Audio haptics showcasing Mukul Saini's AI systems and full-stack builds. Deployed as a zero-build static site on Vercel with strict CSP and HTTP security headers and zero required API secrets.
+
+## Core Architecture & Logic
+- **Zero-Build Static Architecture:** Ships a standalone HTML5/ES6+ bundle (`index.html`) paired with Vercel edge response headers (`vercel.json`) so there is no bundler step or backend database.
+- **3D Spatial Canvas & Theme Engine:** `initThreeJS()`, `update3DTheme()`, `apply3DQuality()`, and `animate()` render a configurable Three.js r128 WebGL background with wireframe inspection (`toggleWireframe()`), reduced-motion fallback (`toggleReducedMotion()`), and real-time Dark/Light + Sapphire/Cyan/Violet CSS token switching (`toggleTheme()`, `setAccent()`).
+- **Interactive UI & Live Telemetry:** Includes a Dynamic Island notification banner (`notifyIsland()`, `closeIsland()`), Control Center overlay (`openControlCenter()`, `toggleControlCenter()`), project detail modal sheets (`openSheet()`, `closeSheet()`, `setProjectFilter()`), Web Audio feedback (`playHaptic()`), and dynamic GitHub Release fetching (`hydrateLiveReleases()` against `https://api.github.com`).
+
+## Key Files Index
+- [index.html](index.html): Complete portfolio UI, inline CSS variable design tokens, project cards, interactive modals (`openSheet`, `closeSheet`), Control Center (`toggleTheme`, `setAccent`, `setQuality`), Three.js r128 renderer (`initThreeJS`, `animate`, `trigger3DPulse`), and live GitHub Release telemetry loader (`hydrateLiveReleases`).
+- [vercel.json](vercel.json): Edge header rules configuring `Content-Security-Policy` (`cdn.tailwindcss.com`, `cdnjs.cloudflare.com`, `api.github.com`), `Strict-Transport-Security`, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy`, and `Permissions-Policy`.
+
+## Exact Setup & Execution Commands
+```powershell
+# Windows (PowerShell)
+git clone https://github.com/smukulsaini369090-hub/mukul-portfolio.git
+cd mukul-portfolio
+npx serve .
+# Or without Node.js:
+python -m http.server 8080
+```
+
+```bash
+# Linux / macOS (Bash / Zsh)
+git clone https://github.com/smukulsaini369090-hub/mukul-portfolio.git
+cd mukul-portfolio
+npx serve .
+# Or without Node.js:
+python3 -m http.server 8080
+```
